@@ -1,0 +1,34 @@
+Employee_ID,Employee_Name,Department,Date,Hours_Worked,Status
+EMP-1001,Employee 1,Sales,2026-11-02,8.0,Present
+EMP-1002,Employee 2,Operations,2026-11-03,8.0,Present
+EMP-1003,Employee 3,Finance,2026-11-04,,Present
+EMP-1004,Employee 4,Engineering,2026-11-05,8.0,Present
+EMP-1005,Employee 5,Sales,2026-11-06,7.5,Present
+EMP-1006,,Operations,2026-11-07,8.0,Present
+EMP-1007,Employee 7,Finance,2026-11-08,8.0,Remote
+EMP-1008,Employee 8,Engineering,2026-11-09,8.0,Present
+EMP-1009,Employee 9,Sales,2026-11-10,24.5,Present
+EMP-1010,Employee 10,Operations,2026-11-11,7.5,Present
+EMP-1011,Employee 11,Finance,2026-11-12,8.0,Present
+EMP-1012,Employee 12,Engineering,2026-11-13,-2.0,Present
+EMP-1013,Employee 13,Sales,2026-11-14,8.0,Present
+EMP-1014,Employee 14,Operations,2026-11-15,8.0,Remote
+EMP-1015,Employee 15,Finance,2026-11-16,eight,Present
+EMP-1016,Employee 16,Engineering,2026-11-17,8.0,Present
+EMP-1017,Employee 17,Sales,2026-11-18,8.0,Present
+EMP-1018,Employee 18,Operations,not-a-date,8.0,Present
+EMP-1019,Employee 19,Finance,2026-11-20,8.0,Present
+EMP-1020,Employee 20,Engineering,2026-11-21,7.5,Present
+EMP-1021,Employee 21,Sales,2026-11-22,8.0,UnknownStatus
+EMP-1022,Employee 22,Operations,2026-11-23,8.0,Present
+EMP-1023,Employee 23,Finance,2026-11-24,8.0,Present
+EMP-1024,Employee 24,Engineering,2026-11-25,8.0,Present
+EMP-1025,Employee 25,Sales,2026-11-26,7.5,Present
+EMP-1026,Employee 26,Operations,2026-11-27,8.0,Present
+EMP-1027,Employee 27,Finance,2026-11-28,8.0,Present
+EMP-1028,Employee 28,Engineering,2026-11-01,8.0,Remote
+EMP-1029,Employee 29,Sales,2026-11-02,8.0,Present
+EMP-1030,Employee 30,Operations,2026-11-03,7.5,Present
+EMP-1001,Employee 1,Sales,2026-11-02,8.0,Present
+EMP-1002,Employee 2,Operations,2026-11-15,8.0,Present
+EMP-1031,Employee 31,Engineering,2026-11-18,15.5,Present
